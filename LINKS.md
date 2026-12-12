@@ -2,7 +2,7 @@
 
 ## Student Information
 - **Name:** Dhruvansh Zala
-- **Student ID:** [your student number]
+- **Student ID:** 041214130
 - **Course:** CST8916 - Fall 2026
 
 ## Repository Links
