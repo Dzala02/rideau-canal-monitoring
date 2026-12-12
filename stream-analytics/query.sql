@@ -2,7 +2,7 @@
 -- Input alias:  iothub-input  (IoT Hub, JSON, consumer group $Default)
 -- Outputs:      cosmos-output (Cosmos DB RideauCanalDB/SensorAggregations, document id field: id)
 --               blob-output   (Blob container historical-data, path aggregations/{date}/{time}, JSON line separated)
--- AI disclosure: drafted with help from Claude (Anthropic); reviewed and tested by the student.
+-- AI disclosure: drafted with help from Claude (Anthropic); reviewed and tested by me
 
 WITH Aggregations AS (
     SELECT
