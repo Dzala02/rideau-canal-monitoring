@@ -1,0 +1,12 @@
+flowchart LR
+    subgraph Sensors["Simulated IoT sensors (Python, every 10 s)"]
+        S1[dows-lake]
+        S2[fifth-avenue]
+        S3[nac]
+    end
+    S1 & S2 & S3 -->|JSON over MQTT| IOT[Azure IoT Hub<br/>3 registered devices]
+    IOT -->|input: iothub-input<br/>consumer group $Default| ASA[Azure Stream Analytics<br/>5-min tumbling window<br/>avg/min/max + safety status]
+    ASA -->|output: cosmos-output<br/>id = location-timestamp| COS[(Azure Cosmos DB<br/>RideauCanalDB / SensorAggregations<br/>partition key /location)]
+    ASA -->|output: blob-output<br/>aggregations/date/time| BLOB[(Azure Blob Storage<br/>historical-data<br/>line-separated JSON)]
+    COS -->|"@azure/cosmos queries"| APP[Azure App Service<br/>Node.js + Express API]
+    APP -->|/api/latest, /api/status, /api/history<br/>auto-refresh 30 s| WEB[Web dashboard<br/>cards, badges, Chart.js]
