@@ -216,7 +216,7 @@ One Cosmos DB document (one location, one 5-minute window):
 
 ## 10. AI Tools Disclosure
 
-This project was completed with the help of Claude (Anthropic), which was used for code, documentation and for setup.
+This project was completed with the help of Claude (Anthropic), which was used for code, setup and help me understand and learn the concepts behind each part of the system
 
 ## 11. References
 
