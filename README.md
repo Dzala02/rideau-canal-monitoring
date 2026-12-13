@@ -216,10 +216,7 @@ One Cosmos DB document (one location, one 5-minute window):
 
 ## 10. AI Tools Disclosure
 
-- **Tool used:** Claude (Anthropic), used as a coding and setup assistant throughout the project.
-- **What the AI did:** Generated most of the code (Python sensor simulator, Stream Analytics query, Express API and dashboard frontend), the Bicep template that created the Azure resources, and first drafts of the README files. It also ran the Azure deployment commands in Cloud Shell and captured the six Azure portal screenshots, working through my browser at my request.
-- **What I did:** I directed the project and made the decisions along the way, for example running IoT Hub in Canada Central after hitting the student subscription's region restrictions. I ran and tested the simulator and dashboard on my own machine and fixed problems as they came up (installing Node.js, a device connection conflict, terminal path issues). I checked the results in the Azure portal and on the live dashboard, created and pushed the three GitHub repositories, took the dashboard screenshots, and recorded and narrated the demo video, where I explain each component, the windowing query and the safety logic.
-- **Learning:** Working through the system end to end, I learned how IoT Hub, Stream Analytics tumbling windows, Cosmos DB partitioning and App Service fit together, and I can explain and modify any part of the code.
+This project was completed with the help of Claude (Anthropic), which was used for code, documentation, Azure setup and screenshots.
 
 ## 11. References
 
