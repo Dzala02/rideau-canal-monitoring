@@ -137,7 +137,7 @@ Node.js + Express backend with `@azure/cosmos`. Endpoints: `/api/latest` (newest
 
 ## 6. Video Demonstration
 
-[Watch the demo on YouTube]([YouTube link])
+[Watch the demo on YouTube](https://youtu.be/RU3Ilboqubc)
 
 ## 7. Setup Instructions
 
@@ -216,9 +216,10 @@ One Cosmos DB document (one location, one 5-minute window):
 
 ## 10. AI Tools Disclosure
 
-- **Tool:** Claude (Anthropic)
-- **Purpose:** Code generation (simulator, Stream Analytics query, Express API, dashboard UI), debugging, and drafting documentation.
-- **Extent:** Claude drafted the code and README text. I set up and configured all Azure resources, ran and tested the system, checked the query results against the safety rules, took the screenshots, recorded the video, and reviewed and edited the code and documentation so I can explain every part.
+- **Tool used:** Claude (Anthropic), used as a coding and setup assistant throughout the project.
+- **What the AI did:** Generated most of the code (Python sensor simulator, Stream Analytics query, Express API and dashboard frontend), the Bicep template that created the Azure resources, and first drafts of the README files. It also ran the Azure deployment commands in Cloud Shell and captured the six Azure portal screenshots, working through my browser at my request.
+- **What I did:** I directed the project and made the decisions along the way, for example running IoT Hub in Canada Central after hitting the student subscription's region restrictions. I ran and tested the simulator and dashboard on my own machine and fixed problems as they came up (installing Node.js, a device connection conflict, terminal path issues). I checked the results in the Azure portal and on the live dashboard, created and pushed the three GitHub repositories, took the dashboard screenshots, and recorded and narrated the demo video, where I explain each component, the windowing query and the safety logic.
+- **Learning:** Working through the system end to end, I learned how IoT Hub, Stream Analytics tumbling windows, Cosmos DB partitioning and App Service fit together, and I can explain and modify any part of the code.
 
 ## 11. References
 
